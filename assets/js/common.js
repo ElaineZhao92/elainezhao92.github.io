@@ -3,33 +3,15 @@ function initPublicationPreview() {
     if (!preview || !preview.showModal) return;
 
     const image = preview.querySelector('img');
-    const zoom = preview.querySelector('.preview-zoom');
-
-    function setZoom(enlarged) {
-        preview.classList.toggle('zoomed', enlarged);
-        zoom.textContent = enlarged ? '−' : '+';
-        zoom.setAttribute('aria-label', enlarged ? 'Zoom out' : 'Zoom in');
-        if (enlarged) {
-            preview.scrollLeft = (preview.scrollWidth - preview.clientWidth) / 2;
-            preview.scrollTop = (preview.scrollHeight - preview.clientHeight) / 2;
-        }
-    }
-
     document.querySelectorAll('.publication-cover').forEach(cover => {
-        cover.addEventListener('click', event => {
-            if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
-            event.preventDefault();
-            image.src = cover.href;
-            image.alt = cover.querySelector('img').alt;
-            setZoom(false);
+        cover.addEventListener('click', () => {
+            const thumbnail = cover.querySelector('img');
+            image.src = thumbnail.src;
+            image.alt = thumbnail.alt;
             preview.showModal();
         });
     });
 
-    image.addEventListener('load', () => {
-        zoom.hidden = image.naturalWidth <= image.clientWidth;
-    });
-    zoom.addEventListener('click', () => setZoom(!preview.classList.contains('zoomed')));
     preview.querySelector('.preview-close').addEventListener('click', () => preview.close());
     preview.addEventListener('click', event => {
         if (event.target === preview) preview.close();
