@@ -3,7 +3,7 @@ title:          "STORM: A Spatio-Temporal Factor Model Based on Dual Vector Quan
 date:           2025-10-24
 selected:       true
 type:           publication
-tags:           ["# AI4Finance", "# spatio-temporal learning", "# factor models", "# portfolio management", "# quantitative trading"]
+tags:           ["# AI4Finance", "# time-series forecasting", "# factor models", "# portfolio management", "# quantitative trading"]
 pub:            "Proceedings of the Nineteenth ACM International Conference on Web Search and Data Mining (WSDM), 2026"
 presentation:     "Oral"  # or "Poster" -- uncomment and set to show a badge
 # pub_pre:        "Submitted to "

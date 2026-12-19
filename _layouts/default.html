@@ -74,6 +74,14 @@
     </div>
     {% include footer.html %}
 
+    <dialog id="publication-preview" aria-label="Enlarged publication figure">
+        <div class="preview-controls">
+            <button type="button" class="preview-zoom" aria-label="Zoom in">+</button>
+            <button type="button" class="preview-close" aria-label="Close preview" autofocus>&times;</button>
+        </div>
+        <img alt="">
+    </dialog>
+
     <!-- Scripts -->
     <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
     <script src="//cdnjs.cloudflare.com/ajax/libs/jquery.lazy/1.7.9/jquery.lazy.min.js"></script>

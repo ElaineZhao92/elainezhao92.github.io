@@ -1,7 +1,7 @@
 ---
 title:          "FilingLoop: Evaluating and Evolving LLM Agents for Corporate Disclosure Review and Revision"
 date:           2026-10-27
-selected:       true
+selected:       false
 tags:           ["# AI4Finance", "# LLM Agents", "# Self-evolving Systems"]
 # pub:            "Proceedings of SIGKDD Conference on Knowledge Discovery and Data Mining (KDD), 2026"
 # presentation:     "Poster"
